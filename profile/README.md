@@ -1,8 +1,8 @@
 <p align="center">
   <img 
-    width="320" 
+    width="820" 
     alt="CRM ERP Platform Logo" 
-    src="https://github.com/user-attachments/assets/a969d295-908f-4cd9-8f3d-670a4371d6fa" 
+    src="https://github.com/user-attachments/assets/d43c3c5d-3310-4cf8-89e0-b9cb6a74ee35"
   />
 </p>
 
