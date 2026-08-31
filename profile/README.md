@@ -6,9 +6,9 @@
   />
 </p>
 
-## Anduril : Gestão empresarial inteligente para empresas modernas
+## Andoor : Gestão empresarial inteligente para empresas modernas
 
-A **Anduril CRM/ERP Platform** é uma solução completa desenvolvida para empresas que precisam centralizar operações comerciais, financeiras e administrativas em um único ecossistema moderno, escalável e seguro.
+A **Andoor CRM/ERP Platform** é uma solução completa desenvolvida para empresas que precisam centralizar operações comerciais, financeiras e administrativas em um único ecossistema moderno, escalável e seguro.
 
 A plataforma combina a eficiência de um **CRM comercial** com a robustez de um **ERP corporativo**, oferecendo controle total sobre:
 
